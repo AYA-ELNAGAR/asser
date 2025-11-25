@@ -1,0 +1,27 @@
+.devo{
+    background-color: salmon;
+    width: 200px;
+    height: 200px;
+}
+
+@media (max-width:600px){
+    .devo{
+        background-color: lightgreen;
+    }
+} 
+
+@media (min-width:601px) and (max-width:800px){
+    .devo{
+        background-color: rgb(10, 203, 20);
+    }
+}
+@media (min-width:801px) and (max-width:1000px){
+    .devo{
+        background-color: blue;
+    }
+}
+@media (min-width:1001px){
+    .devo{
+        background-color: saddlebrown;
+    }
+}
